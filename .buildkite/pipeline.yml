@@ -2,10 +2,10 @@ steps:
   - label: ":bk-status-passed: Test"
     key: test
     agents:
-      queue: v6
+      queue: v7-intel-small
     command: .buildkite/scripts/test.sh
     plugins:
-      - docker-compose#v5.12.1:
+      - docker-compose#v5.19.0:
           config: .buildkite/docker-compose.buildkite.yml
           image-repository: ${GLOBAL_DOCKER_REGISTRY}/build-cache
           image-name: ${BUILDKITE_PIPELINE_SLUG}-test
